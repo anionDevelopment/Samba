@@ -6,6 +6,8 @@ Samba docker container
 
 The image is available on Docker Hub as [aniondev/samba](https://hub.docker.com/r/aniondev/samba).
 
+The currently used Samba-version is 4.22.10-r0.
+
 # What is Samba?
 
 Since 1992, Samba has provided secure, stable and fast file and print services
