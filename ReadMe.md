@@ -8,7 +8,7 @@
 [Samba](https://github.com/anionDevelopment/Samba) is a docker-image for running a [Samba](https://www.samba.org)-server in a docker-container.
 It is based on [dperson/samba](https://github.com/dperson/samba).
 This repository updates the application from the upstream-source (apt) and fixes reported problems.
-The currently used Samba-version is 4.22.10-r0.
+The currently used Samba-version is 4.23.10-r0.
 The image is available on Docker Hub as [aniondev/samba](https://hub.docker.com/r/aniondev/samba).
 The available configuration-options are documented in [Samba/ReadMe.md](https://github.com/anionDevelopment/Samba/blob/main/Samba/ReadMe.md).
 
