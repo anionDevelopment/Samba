@@ -1,4 +1,5 @@
-Hash: SHA256
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
 
 # If you would like to report a security issue
 # you may report it to:
@@ -7,3 +8,20 @@ Expires: 2029-12-31T23:59:59.999
 Encryption: https://raw.githubusercontent.com/anionDev/anionDev/main/PublicKeys/PGP-Key.txt
 Preferred-Languages: en, de
 Canonical: https://raw.githubusercontent.com/anionDevelopment/Samba/main/.well-known/security.txt
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvVGQBLyIDHMspke4cqOMNHa+Jy8FAmsVdR0ACgkQcqOMNHa+
+Jy/62g/+MXN1THAP7r+gpuXv4yyxUyZUWkmcNSjIFxQGFtkIC6bRmxD+d3sScQOg
+1Y1dpWHzde3Z9TYyoEg4eoTA/1OdCkBkBBs0Gow3doj69cuvqd6fJRGjen0fq581
+WjOw+vdDHtopNQL3aAFjaXABGV39IDN2dQ0KBKFLDZVEZ607552sZqAfCgcLwdfw
+oYqpI3v3Oj2Tsr6r48WhH8RBHLEPd55lx7GoZFe5q7obmXMIf4QbkCkn5wmiYEPx
+aiydyqeB+Z5LGsqEI4lt52SgbCIthBlW2Nim4javWCmDEQfT2HRanJXitN6YdYDt
+evyhV9ut6oTbvQpDbBc1FEsxWzGL5Hci9SUdabwAscIpr0g3gyVp2Wo6sRctkC9C
+IiLGtMbddLhNpGMdJg5uEFPKr+/c2/RQKv9dxS9HrHv3abpAMdtwlkc7EXBcckVK
+gGbIYI9jOdtn01eQ/P8xhq3ehMrv+q8i54acJw62idX2/JKDGXGqdq19dO/pE8z/
+n8FSQpOalG22hnf2FkCQZu0WhQv6dSAfeG86U8poSMGjJ5M36nRtYr5DucfJWpzu
+uY8X2sgCHzyIjAWxNlouY2ffWVeb5Mp0JUXemnTu+el1mI2gCZATaRJVAAmi9y2D
+vZL7ZNxh/DYyVGYxzR3ZjwNALdEGtRVyDEQ6+AVrH3T0w2fFJ9U=
+=mpSl
+-----END PGP SIGNATURE-----

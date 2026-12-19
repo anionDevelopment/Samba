@@ -22,7 +22,7 @@ class Updater:
         output = self.__sc.run_program_argsasarray("docker", ["run", "--rm", alpine_image, "sh", "-c", "apk update >/dev/null && apk policy samba"])
         versions: list[str] = []
         for line in GeneralUtilities.string_to_lines(output[1]):
-            match = re.match(r"^\s+(\d+\.\d+\.\d+-r\d+):$", line)
+            match = re.match(r"^(\d+\.\d+\.\d+-r\d+):$", line)
             if match is not None:
                 versions.append(match.group(1))
         return GeneralUtilities.get_only_item_from_list(versions)
